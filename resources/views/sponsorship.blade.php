@@ -645,6 +645,7 @@ body:has(.sp-page) > .w    { width: 100% !important; max-width: none !important;
                 <a href="/produk">MENU</a>
                 <a href="/peringkat">ROTI TERPOPULER</a>
                 <a href="/sponsorship" class="active">SPONSORSHIP</a>
+                <a href="/kontak">CONTACT US</a>
             </nav>
             <a class="sp-account" href="/login" aria-label="Masuk admin">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">

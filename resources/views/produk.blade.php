@@ -304,6 +304,7 @@ body:has(.menu-page) > .w  { max-width: none; padding: 0 }
                 <a href="/produk" class="active">MENU</a>
                 <a href="/peringkat">ROTI TERPOPULER</a>
                 <a href="/sponsorship">SPONSORSHIP</a>
+                <a href="/kontak">CONTACT US</a>
             </nav>
             <a class="menu-account" href="/login" aria-label="Masuk admin">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">

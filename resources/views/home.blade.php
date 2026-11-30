@@ -121,6 +121,7 @@ body:has(.home-page)>.w{width:100%!important;max-width:none!important;margin:0!i
             <a href="/produk">Menu</a>
             <a href="/peringkat">Roti Terpopuler</a>
             <a href="/sponsorship">Sponsorship</a>
+            <a href="/kontak">Contact Us</a>
         </nav>
         <a class="account-link" href="/login" aria-label="Masuk admin">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
