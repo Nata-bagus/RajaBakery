@@ -63,11 +63,9 @@
     <h2 style="font-size:19px; font-weight:800; color:var(--adm-brown)">Daftar Periode Tersimpan</h2>
 </div>
 
+@php($today = now()->toDateString())
 @forelse($periode as $p)
-    @php
-        $today = date('Y-m-d');
-        $isActive = ($today >= $p->tanggal_mulai && $today <= $p->tanggal_selesai);
-    @endphp
+    @php($isActive = ($today >= $p->tanggal_mulai && $today <= $p->tanggal_selesai))
     <div class="periode-row {{ $isActive ? 'is-active' : '' }}">
         <div style="min-width:110px">
             @if($isActive)
