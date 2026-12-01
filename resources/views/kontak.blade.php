@@ -678,7 +678,7 @@ body:has(.kontak-page) > .w { width: 100% !important; max-width: none !important
 
                     @if(empty($p->instagram) && empty($p->facebook) && empty($p->tiktok) && empty($p->whatsapp))
                     <div style="grid-column:1/-1;text-align:center;color:#999;font-size:.88rem;padding:16px">
-                        <a href = "https://www.instagram.com/rajabakery.mlg/" style = "color:black; text-decoration:none;">@rajabakery.mlg</a><br>
+                        <a href = "https://www.instagram.com/rajabakery.mlg/" target="_blank" rel="noopener noreferrer" style = "color:black; text-decoration:none;">@rajabakery.mlg</a><br>
                         <a href = "#" style = "color:black; text-decoration:none;">085198984388</a>
                     </div>
                     @endif
