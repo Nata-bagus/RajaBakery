@@ -298,7 +298,7 @@ body:has(.rank-page) > .w    { width: 100% !important; max-width: none !importan
                 <h3>Hubungi Kami</h3>
                 <p>{{ $ft->alamat ?? 'Jl. Abdul Hadi no 13 Kota Malang' }}</p>
                 <p>{{ $ft->email ?? 'halo@gmail.com' }}</p>
-                <p>Jam operasional 08:00 – 22:00</p>
+                <p>Jam operasional 07.00 – 21.00</p>
             </div>
         </div>
     </footer>

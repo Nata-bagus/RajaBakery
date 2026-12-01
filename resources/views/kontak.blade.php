@@ -678,7 +678,8 @@ body:has(.kontak-page) > .w { width: 100% !important; max-width: none !important
 
                     @if(empty($p->instagram) && empty($p->facebook) && empty($p->tiktok) && empty($p->whatsapp))
                     <div style="grid-column:1/-1;text-align:center;color:#999;font-size:.88rem;padding:16px">
-                        Media sosial belum diatur.
+                        <a href = "https://www.instagram.com/rajabakery.mlg/" style = "color:black; text-decoration:none;">@rajabakery.mlg</a><br>
+                        <a href = "" style = "color:black; text-decoration:none;">085198984388</a>
                     </div>
                     @endif
                 </div>
@@ -719,7 +720,7 @@ body:has(.kontak-page) > .w { width: 100% !important; max-width: none !important
                 <h4>Hubungi Kami</h4>
                 <div class="kontak-footer-links">
                     @if(!empty($p->email))<a href="mailto:{{ $p->email }}">{{ $p->email }}</a>@endif
-                    <a href="/kontak">Jam operasional 08.00 – 22.00</a>
+                    <a href="/kontak">Jam operasional 07.00 – 21.00</a>
                 </div>
             </div>
         </div>

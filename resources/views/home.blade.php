@@ -254,7 +254,7 @@ body:has(.home-page)>.w{width:100%!important;max-width:none!important;margin:0!i
                 <h3>Hubungi Kami</h3>
                 <p>{{ $pf->alamat ?? 'Jl. Abdul Hadi no 13 Kota Malang' }}</p>
                 <p>{{ $pf->email ?? 'halo@gmail.com' }}</p>
-                <p>Jam operasional 08:00 - 22:00</p>
+                <p>Jam operasional 07:00 - 21:00</p>
             </div>
         </div>
     </footer>
